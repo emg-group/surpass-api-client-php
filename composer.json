@@ -1,0 +1,32 @@
+{
+  "name": "emg-systems/surpass-api-client-php",
+  "type": "library",
+  "description": "PHP client of the SURPASS Digital Infrastructure's public API",
+  "minimum-stability": "stable",
+  "license": "GPL-3.0-or-later",
+  "authors": [
+    {
+      "name": "Bese Pál",
+      "email": "bese.pal@emg.systems"
+    }
+  ],
+  "require": {
+    "php": "^8.0",
+    "netresearch/jsonmapper": "^4.0.0",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^9",
+    "overtrue/phplint": "^2.0",
+    "phpmd/phpmd": "@stable"
+  },
+  "autoload": {
+    "classmap": [
+      "src/"
+    ],
+    "psr-4": {
+      "EmgSystems\\SURPASS\\": "src/"
+    }
+  }
+}
